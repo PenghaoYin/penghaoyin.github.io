@@ -1,0 +1,30 @@
+# Personal homepage, built by GitHub Pages with Jekyll.
+title: "Penghao Yin's Homepage"
+name: "Penghao Yin"
+description: "Penghao Yin, master's student at Tsinghua University. Research in self-improving agents, synthetic data, and foundation models."
+url: "https://penghaoyin.github.io"
+baseurl: ""
+locale: "en-US"
+
+# Profile links used by _pages/about.html.
+author:
+  googlescholar: "https://scholar.google.com/citations?user=5D37secAAAAJ&hl=zh-CN"
+  github: "penghaoyin"
+  linkedin: "penghao-yin-832285369"
+  zhihu: "go-fighting-87"
+
+include:
+  - _pages
+exclude:
+  - README.md
+  - LICENSE
+  - Gemfile
+  - Gemfile.lock
+  - Dockerfile
+  - docker-compose.yaml
+  - local
+  - vendor
+
+plugins:
+  - jekyll-sitemap
+  - jekyll-redirect-from
